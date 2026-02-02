@@ -1,0 +1,137 @@
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #1d3557, #457b9d);
+  min-height: 100vh;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.container {
+  background-color: #f1faee;
+  width: 90%;
+  max-width: 500px;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+h1 {
+  text-align: center;
+  color: #1d3557;
+  margin-bottom: 20px;
+}
+
+.form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+#tarea {
+  flex: 1;
+  padding: 10px;
+  font-size: 16px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+#agregar {
+  padding: 10px 15px;
+  background-color: #2a9d8f;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+#agregar:hover {
+  background-color: #21867a;
+}
+
+#lista-tareas {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.tarea {
+  background-color: #ffffff;
+  padding: 10px 15px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.tarea:hover {
+  transform: scale(1.01);
+}
+
+.tarea span {
+  cursor: pointer;
+}
+
+.tarea.completada span {
+  text-decoration: line-through;
+  color: #888;
+}
+
+.eliminar {
+  background-color: #e63946;
+  border: none;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.eliminar:hover {
+  background-color: #c92d3a;
+}
+
+.filtros {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 15px;
+}
+
+.filtro-btn {
+  flex: 1;
+  margin: 0 5px;
+  padding: 8px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background-color: #a8dadc;
+  color: #1d3557;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.filtro-btn:hover {
+  background-color: #7fcfd1;
+}
+
+.filtro-btn.activo {
+  background-color: #1d3557;
+  color: white;
+}
+.estado {
+  font-size: 12px;
+  font-weight: bold;
+  margin-left: 10px;
+}
+
+.estado.pendiente {
+  color: #e76f51; /* rojo suave */
+}
+
+.estado.completada {
+  color: #2a9d8f; /* verde */
+}
